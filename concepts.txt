@@ -1,0 +1,2 @@
+API Sentinel
+A command-line tool built with Python to automate API testing. It sends requests to web servers, checks if they return the correct data (JSON), and ensures the server status is healthy. Designed to replace manual checking with an automated report system.
